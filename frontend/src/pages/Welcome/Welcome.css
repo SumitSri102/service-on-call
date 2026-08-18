@@ -1,0 +1,131 @@
+.welcome-page {
+  min-height: 100vh;
+  background: #f6f8fa;
+  color: #17202a;
+}
+
+.welcome-nav {
+  height: 72px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-bottom: 1px solid #e8ebed;
+}
+
+.welcome-logo {
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+}
+
+.welcome-logo span {
+  color: #1769aa;
+}
+
+.welcome-login {
+  padding: 9px 21px;
+  border: 1px solid #d7dce0;
+  border-radius: 7px;
+  background: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.welcome-login:hover {
+  background: #f5f6f7;
+}
+
+.welcome-content {
+  max-width: 850px;
+  margin: auto;
+  padding: 120px 25px;
+  text-align: center;
+}
+
+.welcome-label {
+  margin-bottom: 18px;
+  color: #1769aa;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.welcome-content h1 {
+  margin-bottom: 24px;
+  font-size: 58px;
+  line-height: 1.08;
+  letter-spacing: -2.7px;
+}
+
+.welcome-content h1 span {
+  color: #1769aa;
+}
+
+.welcome-description {
+  max-width: 600px;
+  margin: auto;
+  color: #626b75;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.welcome-actions {
+  margin-top: 36px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 13px 25px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-btn {
+  border: 1px solid #1769aa;
+  background: #1769aa;
+  color: #ffffff;
+}
+
+.primary-btn:hover {
+  background: #12598f;
+}
+
+.secondary-btn {
+  border: 1px solid #d3d8dc;
+  background: #ffffff;
+  color: #17202a;
+}
+
+.secondary-btn:hover {
+  background: #f1f3f4;
+}
+
+.welcome-note {
+  margin-top: 26px;
+  color: #89919a;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .welcome-content {
+    padding: 90px 20px;
+  }
+
+  .welcome-content h1 {
+    font-size: 42px;
+  }
+
+  .welcome-actions {
+    flex-direction: column;
+    max-width: 280px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

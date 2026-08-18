@@ -1,0 +1,152 @@
+.booking-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  color: #172033;
+}
+
+.booking-header {
+  height: 76px;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8%;
+}
+
+.booking-logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.booking-logo span {
+  color: #1674bd;
+}
+
+.back-button {
+  color: #172033;
+  text-decoration: none;
+}
+
+.booking-container {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.booking-card {
+  width: 100%;
+  max-width: 600px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.booking-label {
+  color: #1674bd;
+  font-weight: 700;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.booking-card h1 {
+  margin: 12px 0 8px;
+  font-size: 34px;
+}
+
+.booking-service {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.booking-price {
+  margin-bottom: 30px;
+  font-size: 17px;
+}
+
+.booking-price strong {
+  font-size: 22px;
+}
+
+.booking-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.booking-card label {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.booking-card input,
+.booking-card select,
+.booking-card textarea {
+  padding: 13px;
+  border: 1px solid #d7dce3;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.booking-card textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.confirm-booking {
+  margin-top: 20px;
+  padding: 14px;
+  background: #1674bd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.confirm-booking:hover {
+  background: #125f9c;
+}
+.booking-success {
+  text-align: center;
+}
+
+.success-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+
+  border-radius: 50%;
+
+  background: #eaf6ef;
+  color: #16834b;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.booking-success h1 {
+  margin-bottom: 12px;
+}
+
+.booking-success p {
+  color: #667085;
+  line-height: 1.6;
+}
+
+.success-note {
+  margin-bottom: 30px;
+}
+
+.booking-success .confirm-booking {
+  display: block;
+  text-decoration: none;
+}

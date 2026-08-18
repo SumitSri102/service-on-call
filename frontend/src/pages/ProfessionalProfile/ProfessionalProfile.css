@@ -1,0 +1,125 @@
+.professional-profile {
+  min-height: 100vh;
+  background: #f8fafc;
+  color: #172033;
+}
+
+.profile-header {
+  height: 76px;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 8%;
+}
+
+.profile-header button {
+  padding: 10px 18px;
+  background: white;
+  border: 1px solid #d8dee7;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.customer-logo {
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.customer-logo span {
+  color: #1976b9;
+}
+
+.profile-container {
+  max-width: 700px;
+  margin: 70px auto;
+  padding: 50px;
+
+  text-align: center;
+
+  background: white;
+  border: 1px solid #e4e8ee;
+  border-radius: 16px;
+}
+
+.profile-avatar {
+  width: 90px;
+  height: 90px;
+
+  margin: 0 auto 20px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #eaf4fb;
+  color: #1976b9;
+
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.profile-container h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+}
+
+.profile-service {
+  color: #667085;
+  font-size: 18px;
+}
+
+.profile-rating {
+  margin: 20px 0;
+  font-weight: 600;
+}
+
+.profile-location {
+  color: #667085;
+}
+
+.profile-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+
+  margin: 35px 0;
+}
+
+.profile-info div {
+  padding: 20px 10px;
+  background: #f8fafc;
+  border-radius: 10px;
+}
+
+.profile-info span {
+  display: block;
+  color: #667085;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.profile-info strong {
+  font-size: 15px;
+}
+
+.book-btn {
+  width: 100%;
+  padding: 14px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #1976b9;
+  color: white;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
